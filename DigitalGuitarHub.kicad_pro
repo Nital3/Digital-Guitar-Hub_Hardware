@@ -36,7 +36,96 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "footprint_link_issues|1257300|419100|18bca1a3-2449-4973-86ba-584f1e196b3a|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "footprint_link_issues|355600|419100|ffacae42-39bf-49ac-ade7-0cfa95942a7f|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "multiple_net_names|1447800|787400|b759d8da-37d6-4696-8307-27b0c44ca74f|2737865d-2668-479b-adf1-372320afbbef|/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d|/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d|/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d",
+        ""
+      ],
+      [
+        "pin_not_driven|3454400|2273300|0eaa8d2b-6c7f-463e-8459-ae0642a62d15|00000000-0000-0000-0000-000000000000|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|",
+        ""
+      ],
+      [
+        "pin_not_driven|3556000|2273300|c1a9dc8e-8062-4aa0-b5a5-ed5b4bd7a6af|00000000-0000-0000-0000-000000000000|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|",
+        ""
+      ],
+      [
+        "pin_to_pin|1181100|342900|a0dfae66-38e1-463a-85f7-11e908d0fde4|04e8b3c7-8e53-4fe6-95e2-6c25d860739b|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|1181100|444500|a2d82965-a918-42bf-9e44-d1b93f4640ed|6146bf39-b3cf-4580-b150-9fbca870a23a|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|2463800|863600|4e4cd064-7871-489e-9066-fac69b9dee70|dab4d686-9602-44db-8f36-970b62f21ad2|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|2717800|1168400|70ddc93c-346f-4cb2-85f3-650eeebd59c4|7a0aa1ca-782c-4cc8-a7f7-35e60c5aab79|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|3403600|2120900|16f80140-6202-4382-8367-b34db362e68d|7c8f70fe-5422-47e6-98eb-69fadeab67b6|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|3403600|2146300|a87b0dc0-ca7d-43a2-9142-6bab60b6600d|ccb22657-ee95-4a58-9a98-5af4071c6aea|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|3403600|2171700|e219a490-35a1-42c6-a44a-1155698bf12d|c3d8677b-3a0b-448c-9819-9a0d0f043a80|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|3479800|2222500|67cc2d97-b4de-4d75-8f5c-392ae2120733|0eaa8d2b-6c7f-463e-8459-ae0642a62d15|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|3530600|2222500|307b07e7-06fe-48b3-9a9b-5c910023ffd4|c1a9dc8e-8062-4aa0-b5a5-ed5b4bd7a6af|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|3606800|2171700|6f53323f-66df-4326-a376-154b5120121c|32be1a04-3c06-4314-8e18-5ad75e23d133|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|431800|342900|aa601023-3574-4d57-8ef9-5b5e8c9d0896|dc68eac7-2a0c-4b3a-a3de-5e38ea8e922f|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|431800|393700|9e7a22a4-0d78-480c-8939-ec77fa20baf4|1a6e7b3c-a357-4980-8dab-1e5f3011fb8f|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|431800|444500|77fb4f36-025e-442f-aee2-14141cb66363|7bac43ef-fd1c-49b2-8899-955ac8bc48cf|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|431800|469900|dc68eac7-2a0c-4b3a-a3de-5e38ea8e922f|0f6d5bbc-fa0b-44d2-ae9b-5c9bd1a15bbf|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|635000|1352550|8191b1ff-06e3-4ee1-8eed-3931308b3050|c706e153-1434-43c3-bfd9-a759e33ff394|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "pin_to_pin|800100|857250|f2c63787-290f-4a11-820f-a1eb64a2b3cc|e0e1e203-1f36-4e91-b457-d50ca7330261|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4",
+        ""
+      ],
+      [
+        "power_pin_not_driven|431800|1397000|f7efd11a-bda7-4ea3-ae14-00ff0d2b9416|00000000-0000-0000-0000-000000000000|/1a9582e9-448a-4404-b9ed-af84de05bda4|/1a9582e9-448a-4404-b9ed-af84de05bda4|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -243,7 +332,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -561,6 +650,54 @@
           "label": "Sim.Device",
           "name": "Sim.Device",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "rating",
+          "name": "rating",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S4.2_DVDD",
+          "name": "KLC_S4.2_DVDD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S4.2_VREG_LX",
+          "name": "KLC_S4.2_VREG_LX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -571,7 +708,7 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {},
-    "connection_grid_size": 50.0,
+    "connection_grid_size": 25.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
       "dashed_lines_gap_length_ratio": 3.0,
@@ -619,7 +756,7 @@
         "uuid": "1a9582e9-448a-4404-b9ed-af84de05bda4"
       }
     ],
-    "used_designators": "#PWR10",
+    "used_designators": "D1-75,BT1-2,#PWR1-79,J1-7,R1-27,#FLG1-6,C1-39,F1,JP1-2,Q1-3,U1-10,Y1,H1-4",
     "variants": []
   },
   "sheets": [
@@ -628,8 +765,8 @@
       "DigitalGuitarHub"
     ],
     [
-      "4597f755-7d0f-4226-8fa0-e9cc8299a719",
-      "RP2350"
+      "4be6bb41-c768-4833-9a30-0b4f257b1b4d",
+      "RP2354"
     ],
     [
       "f7cb9b8f-0424-467f-ac33-e32c7170f63e",
