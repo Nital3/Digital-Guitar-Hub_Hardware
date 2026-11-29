@@ -1409,172 +1409,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:Jumper_2_Small_Open"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 2.794 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Jumper_2_Small_Open"
-				(at 0 -2.286 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Jumper, 2-pole, small symbol, open"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Jumper SPST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Jumper_2_Small_Open_0_0"
-				(circle
-					(center -1.016 0)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.016 0)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Jumper_2_Small_Open_0_1"
-				(arc
-					(start -0.762 0.7656)
-					(mid 0 1.0189)
-					(end 0.762 0.7656)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Jumper_2_Small_Open_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.27)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.27)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "MCU_RaspberryPi:RP2354A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2998,6 +2832,309 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+1V1"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+1V1"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+1V1\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+1V1_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+1V1_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_names
@@ -3536,8 +3673,16 @@
 		(uuid "1c045502-1b01-42fe-bc19-ef5da862ba25")
 	)
 	(no_connect
+		(at 43.18 218.44)
+		(uuid "61ce9380-8e9d-4c1c-a74a-aac3a773a864")
+	)
+	(no_connect
 		(at 85.09 119.38)
 		(uuid "6b646b3c-72e7-42eb-ab7d-5d1726edd597")
+	)
+	(no_connect
+		(at 55.88 223.52)
+		(uuid "7acab749-f73d-407d-ad90-01c49a7428eb")
 	)
 	(no_connect
 		(at 43.18 226.06)
@@ -3675,6 +3820,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 99.06) (xy 135.89 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14a74468-55dc-4023-9601-7c8ad432ff37")
+	)
+	(wire
+		(pts
 			(xy 46.99 45.72) (xy 46.99 46.99)
 		)
 		(stroke
@@ -3755,7 +3910,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 134.62) (xy 45.72 137.16)
+			(xy 45.72 150.495) (xy 45.72 153.035)
 		)
 		(stroke
 			(width 0)
@@ -3982,6 +4137,16 @@
 			(type default)
 		)
 		(uuid "3fe980b5-5d9f-427e-9539-c6230c2cfeee")
+	)
+	(wire
+		(pts
+			(xy 144.78 101.6) (xy 135.89 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "417eaf2f-9b20-4529-87ac-d9d28529d91c")
 	)
 	(wire
 		(pts
@@ -4312,6 +4477,16 @@
 			(type default)
 		)
 		(uuid "7da3a0ce-1208-4248-9913-86c4a88c6c54")
+	)
+	(wire
+		(pts
+			(xy 45.72 136.525) (xy 45.72 140.335)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e4cfc87-6895-4346-8936-0e41d656ea95")
 	)
 	(wire
 		(pts
@@ -4655,16 +4830,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 99.06) (xy 165.1 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c638f2b8-676c-48f8-a3aa-cb2dae5308b8")
-	)
-	(wire
-		(pts
 			(xy 135.89 91.44) (xy 144.78 91.44)
 		)
 		(stroke
@@ -4695,16 +4860,6 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 218.44) (xy 43.18 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8d6d8b1-8cf0-45d1-9ed6-2714fa56960f")
-	)
-	(wire
-		(pts
 			(xy 97.79 38.1) (xy 87.63 38.1)
 		)
 		(stroke
@@ -4732,16 +4887,6 @@
 			(type default)
 		)
 		(uuid "cb0ee4ec-76ae-49d6-b41c-9f04504ee86b")
-	)
-	(wire
-		(pts
-			(xy 68.58 223.52) (xy 55.88 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce4b964a-75dd-4bca-86cc-f8571e1b04ef")
 	)
 	(wire
 		(pts
@@ -4915,7 +5060,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 127) (xy 45.72 129.54)
+			(xy 45.72 127) (xy 45.72 131.445)
 		)
 		(stroke
 			(width 0)
@@ -5023,26 +5168,6 @@
 		)
 		(uuid "fe004c1b-32ab-442b-aa89-4507c2f386c1")
 	)
-	(wire
-		(pts
-			(xy 135.89 101.6) (xy 165.1 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fec3b3e3-5021-4cc7-9b68-b5ef861f53fa")
-	)
-	(label "UART1_RX"
-		(at 165.1 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "08c53634-84c2-4cda-92a0-53c83509ba7a")
-	)
 	(label "XIN"
 		(at 78.74 259.08 180)
 		(effects
@@ -5083,16 +5208,6 @@
 		)
 		(uuid "1f2595b8-23c1-4dd5-85d4-827e7e109baf")
 	)
-	(label "UART1_TX"
-		(at 165.1 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "38a17431-3307-4871-b43f-6d84caba41d0")
-	)
 	(label "QSPI_SS"
 		(at 71.12 111.76 0)
 		(effects
@@ -5102,16 +5217,6 @@
 			(justify left bottom)
 		)
 		(uuid "7160aacc-1d60-4738-bb9c-6b3aa48fc471")
-	)
-	(label "UART1_RX"
-		(at 68.58 223.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "96313de3-59ce-4a32-98ae-5b212fa32a97")
 	)
 	(label "SWCLK"
 		(at 71.12 149.86 0)
@@ -5173,16 +5278,6 @@
 		)
 		(uuid "f4514afc-58de-4df5-9aea-ce0e3d7f7f2e")
 	)
-	(label "UART1_TX"
-		(at 33.02 218.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f82e8bdc-db00-4545-835c-67f7562b58d3")
-	)
 	(hierarchical_label "GPIO_7"
 		(shape bidirectional)
 		(at 144.78 96.52 0)
@@ -5204,6 +5299,17 @@
 			(justify left)
 		)
 		(uuid "1a4527e9-83e1-428d-86a9-2d1ceafbce6a")
+	)
+	(hierarchical_label "GPIO_8"
+		(shape bidirectional)
+		(at 144.78 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1b071757-9d5d-4243-9bf4-2ca286781f20")
 	)
 	(hierarchical_label "GPIO_11"
 		(shape bidirectional)
@@ -5381,6 +5487,17 @@
 		)
 		(uuid "7699d60a-1101-4601-bf16-27157b5821ba")
 	)
+	(hierarchical_label "GPIO_9"
+		(shape bidirectional)
+		(at 144.78 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "76a0a812-6e67-4f61-ac96-59e521c46ac3")
+	)
 	(hierarchical_label "GPIO_3"
 		(shape bidirectional)
 		(at 144.78 86.36 0)
@@ -5524,7 +5641,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005edc82df")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR065"
 			(at 110.49 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -5583,7 +5700,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR060")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -5613,7 +5730,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005eed9ba4")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR057"
 			(at 107.95 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5672,7 +5789,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR059")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -5702,7 +5819,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005eeee897")
-		(property "Reference" "C32"
+		(property "Reference" "C30"
 			(at 105.664 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6113,7 +6230,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C32")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -6143,7 +6260,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005eef00bb")
-		(property "Reference" "C31"
+		(property "Reference" "C29"
 			(at 95.504 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6554,7 +6671,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C31")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -6584,7 +6701,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005eef0473")
-		(property "Reference" "C30"
+		(property "Reference" "C28"
 			(at 85.344 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6995,7 +7112,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C30")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -7025,7 +7142,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005eef0994")
-		(property "Reference" "C29"
+		(property "Reference" "C27"
 			(at 74.93 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7436,7 +7553,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C29")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -7466,7 +7583,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005eef89b3")
-		(property "Reference" "C28"
+		(property "Reference" "C26"
 			(at 64.77 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7877,7 +7994,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C28")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -7907,7 +8024,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005eef89bd")
-		(property "Reference" "C27"
+		(property "Reference" "C25"
 			(at 54.61 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8318,7 +8435,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C27")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -8347,7 +8464,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f1af967")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR067"
 			(at 124.46 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -8406,7 +8523,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR062")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -8423,7 +8540,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f1af973")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR069"
 			(at 124.46 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -8482,7 +8599,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR063")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -8499,7 +8616,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03b8d390-d9e3-49f9-a9cb-326d454073fc")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR063"
 			(at 45.72 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -8558,7 +8675,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR056")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -8587,7 +8704,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "100d8571-a9e8-4bae-8312-52aa7ac38044")
-		(property "Reference" "C36"
+		(property "Reference" "C33"
 			(at 156.591 42.0116 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8998,7 +9115,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C36")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -9017,6 +9134,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+1V1")
+		(at 129.54 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "23220d18-d1ff-427e-a445-58114c77e9bf")
+		(property "Reference" "#PWR058"
+			(at 129.54 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+1V1"
+			(at 129.54 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V1\""
+			(at 129.54 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3a4c2b3-a143-46fa-8d66-d09db6e6ddaf")
+		)
+		(instances
+			(project "DigitalGuitarHub"
+				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 46.99 43.18 0)
 		(mirror y)
@@ -9028,7 +9223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "258c4816-45ff-4431-9120-72ed127013b5")
-		(property "Reference" "C26"
+		(property "Reference" "C24"
 			(at 44.45 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9439,7 +9634,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C26")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -9468,7 +9663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f67026c-4e6d-497e-a3fd-6ef9aa34e4e3")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR075"
 			(at 25.4 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -9527,7 +9722,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR050")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -9556,7 +9751,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "32aff41a-5657-48c6-bc39-0065bd096f35")
-		(property "Reference" "R21"
+		(property "Reference" "R29"
 			(at 42.799 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9609,7 +9804,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190 "
+		(property "LCSC" "C21190"
 			(at 45.72 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9965,7 +10160,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "R21")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -9995,7 +10190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33e31dbb-cb38-4cd1-a121-5f1e3b344a6c")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR062"
 			(at 45.72 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10054,7 +10249,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR055")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -10073,6 +10268,177 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+1V1")
+		(at 165.1 209.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "38a7d332-323c-40a5-85f7-a5989520021f")
+		(property "Reference" "#PWR068"
+			(at 165.1 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+1V1"
+			(at 165.1 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V1\""
+			(at 165.1 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0baa481-4600-4a20-be3e-61a3da56c5fc")
+		)
+		(instances
+			(project "DigitalGuitarHub"
+				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 45.72 145.415 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3e0c630e-d522-4e47-af7f-8f98dd043c05")
+		(property "Reference" "SW3"
+			(at 46.99 144.1449 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BOOTSEL"
+			(at 46.99 146.6849 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+			(at 40.64 145.415 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 145.415 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 45.72 145.415 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C318884"
+			(at 45.72 145.415 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf8a8fb4-449c-4e15-a8b8-dd57bf365495")
+		)
+		(pin "2"
+			(uuid "174b0fe9-b1be-43ed-a4e4-1ae738be859d")
+		)
+		(instances
+			(project "DigitalGuitarHub"
+				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 29.21 231.14 0)
 		(mirror y)
@@ -10084,7 +10450,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53865889-fba7-463b-b843-38aa9070d30d")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR073"
 			(at 29.21 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -10143,7 +10509,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR052")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -10166,7 +10532,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "59b2e36a-2d44-46bd-9766-eb99e2b3298c")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR059"
 			(at 153.67 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10225,7 +10591,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR066")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -10476,7 +10842,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5fb29ec2-b54b-4ab0-9fdb-422f36113ce4")
-		(property "Reference" "C23"
+		(property "Reference" "C38"
 			(at 33.02 267.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10886,7 +11252,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C23")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -10905,116 +11271,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:Jumper_2_Small_Open")
-		(at 45.72 132.08 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "62b0a42f-a199-473d-984f-b4b960e47219")
-		(property "Reference" "JP2"
-			(at 51.054 133.35 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BOOTSEL"
-			(at 51.054 130.81 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 45.72 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 45.72 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jumper, 2-pole, small symbol, open"
-			(at 45.72 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "M" ""
-			(at 45.72 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 45.72 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5ec1bd61-805b-44a3-b192-47908cd68a7a")
-		)
-		(pin "2"
-			(uuid "9cc2b89d-4d2d-4142-a116-7b9ce8714b10")
-		)
-		(instances
-			(project "DigitalGuitarHub"
-				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "JP2")
-					(unit 1)
-				)
-			)
-			(project "Light-Beam_MOBO"
-				(path "/68b992b7-e13d-4842-b44f-6087b458d793/621350ef-9699-487b-af0e-b16bf7b17a04"
-					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 45.72 137.16 0)
+		(at 45.72 153.035 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11023,8 +11281,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "73705835-2741-4001-93c6-f631ff0756ae")
-		(property "Reference" "#PWR057"
-			(at 45.72 143.51 0)
+		(property "Reference" "#PWR064"
+			(at 45.72 159.385 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11035,7 +11293,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.847 141.5542 0)
+			(at 45.847 157.4292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11045,7 +11303,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 137.16 0)
+			(at 45.72 153.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11056,7 +11314,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 137.16 0)
+			(at 45.72 153.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11067,7 +11325,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 45.72 137.16 0)
+			(at 45.72 153.035 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11082,95 +11340,13 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR057")
-					(unit 1)
-				)
-			)
-			(project "Light-Beam_MOBO"
-				(path "/68b992b7-e13d-4842-b44f-6087b458d793/621350ef-9699-487b-af0e-b16bf7b17a04"
-					(reference "#PWR091")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 129.54 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7c23625a-0710-47c3-8048-0d0d86cb76f6")
-		(property "Reference" "#PWR064"
-			(at 129.54 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+1V2"
-			(at 129.921 28.6258 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 129.54 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3c0c288b-530b-4c62-8cd2-8f7921494291")
-		)
-		(instances
-			(project "DigitalGuitarHub"
-				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
 					(reference "#PWR064")
 					(unit 1)
 				)
 			)
 			(project "Light-Beam_MOBO"
 				(path "/68b992b7-e13d-4842-b44f-6087b458d793/621350ef-9699-487b-af0e-b16bf7b17a04"
-					(reference "#PWR085")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -11188,7 +11364,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7fbe7b7a-89e7-471d-a5e7-e0407236f513")
-		(property "Reference" "R23"
+		(property "Reference" "R30"
 			(at 74.803 99.187 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11597,7 +11773,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "R23")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -11626,7 +11802,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83eee850-acae-40f5-a31d-249c1659d39e")
-		(property "Reference" "C25"
+		(property "Reference" "C34"
 			(at 48.641 101.7016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12037,7 +12213,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C25")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -12067,7 +12243,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86f4e8c5-0e16-4c69-adb2-5f3f0cde2d03")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR072"
 			(at 73.66 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -12126,7 +12302,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR058")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -12149,7 +12325,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ca2a8d7-b8ce-4ff0-8cdb-5cd6740618b5")
-		(property "Reference" "R22"
+		(property "Reference" "R33"
 			(at 64.77 263.9822 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12202,7 +12378,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190 "
+		(property "LCSC" "C21190"
 			(at 64.77 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -12558,7 +12734,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "R22")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -12907,7 +13083,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c77ddd7-0f01-4a10-8d25-561e0b821e2b")
-		(property "Reference" "C34"
+		(property "Reference" "C31"
 			(at 132.461 42.0116 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13318,7 +13494,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C34")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -13347,7 +13523,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4b8bcb5-12d2-46ac-ad80-d0809cbeedc8")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR070"
 			(at 144.78 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -13406,83 +13582,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR065")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 165.1 209.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a72c114c-e6ae-4738-a8b9-e0333689bf51")
-		(property "Reference" "#PWR067"
-			(at 165.1 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+1V2"
-			(at 165.481 205.1558 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 165.1 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.1 209.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 165.1 209.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "992420c1-0b58-4004-bf5e-92f814120ecd")
-		)
-		(instances
-			(project "DigitalGuitarHub"
-				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR067")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -13499,7 +13599,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7e02c88-f015-475a-8d29-fafe9d2b1cec")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR071"
 			(at 165.1 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -13558,7 +13658,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR068")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -13576,7 +13676,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bcf6f2de-a188-4d10-9500-eb7d5149fafc")
-		(property "Reference" "C24"
+		(property "Reference" "C23"
 			(at 34.29 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13987,7 +14087,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C24")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -14088,6 +14188,432 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 45.72 133.985 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c3134a98-b5a2-4f70-a0ba-00a3cd19945b")
+		(property "Reference" "R32"
+			(at 49.276 135.128 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 49.276 132.8166 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 45.72 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C21190.pdf"
+			(at 45.72 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 45.72 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 45.72 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Model" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Order link" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Contact Resistance (mΩ)" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Gender" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IR (A)" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L (mm)" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer URL" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Match Code" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pins (pcs)" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pitch" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Polarization" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Test Condition P" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tol. R" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Type" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Working Voltage (V (AC))" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCL" ""
+			(at 45.72 133.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "rating" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_DVDD" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VREG_LX" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "M" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 45.72 133.985 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0737ff4-c18e-4382-84a4-3af4d3362834")
+		)
+		(pin "2"
+			(uuid "b4633a8b-266e-4353-9477-47def76704b1")
+		)
+		(instances
+			(project "DigitalGuitarHub"
+				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 41.91 264.16 0)
 		(unit 1)
@@ -14098,7 +14624,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c515634f-0470-498d-b02e-ba4c3e353945")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR074"
 			(at 41.91 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -14157,7 +14683,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR054")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -14189,7 +14715,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d030c15d-ea7f-461c-a48a-2565bee0b1ee")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR066"
 			(at 29.21 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -14249,7 +14775,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR051")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -14272,7 +14798,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0516a11-f468-4102-8541-961bef0ebd4e")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR060"
 			(at 36.83 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14331,7 +14857,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "#PWR053")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -14361,7 +14887,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1f039f7-d7c6-4d12-8de5-619e78234366")
-		(property "Reference" "J7"
+		(property "Reference" "J8"
 			(at 49.53 232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14480,7 +15006,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "J7")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -14503,7 +15029,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da67177c-3546-442b-97ea-b7470ff6b928")
-		(property "Reference" "C33"
+		(property "Reference" "C35"
 			(at 126.746 222.123 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14882,7 +15408,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C33")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -15345,7 +15871,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e58f8ffe-87d3-4d32-8a34-b9bb60ee2de1")
-		(property "Reference" "C35"
+		(property "Reference" "C32"
 			(at 143.891 42.0116 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15756,7 +16282,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C35")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -15786,7 +16312,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6797f1f-7e30-4482-b9ba-51f52e578771")
-		(property "Reference" "R24"
+		(property "Reference" "R31"
 			(at 74.803 106.299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16195,7 +16721,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "R24")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -16224,7 +16750,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f692318b-f295-4f1f-82c4-bccc96efd43c")
-		(property "Reference" "C37"
+		(property "Reference" "C36"
 			(at 167.386 222.123 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16603,7 +17129,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C37")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -16620,7 +17146,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8e6e3c5-d783-4f7e-9568-47a2863d5b1c")
-		(property "Reference" "C22"
+		(property "Reference" "C37"
 			(at 33.02 257.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17030,7 +17556,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/4be6bb41-c768-4833-9a30-0b4f257b1b4d"
-					(reference "C22")
+					(reference "C37")
 					(unit 1)
 				)
 			)

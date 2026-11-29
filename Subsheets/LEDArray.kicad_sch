@@ -7054,344 +7054,6 @@
 		(uuid "c8780f82-340f-4dab-9a6a-be630ac13b2f")
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 105.41 90.805 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "06735fb4-92ec-47d9-954c-d885b8b1f34b")
-		(property "Reference" "R26"
-			(at 102.489 89.535 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 102.489 91.8464 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 105.41 90.805 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C21190.pdf"
-			(at 105.41 90.805 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 105.41 90.805 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C21190 "
-			(at 105.41 90.805 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Model" ""
-			(at 105.41 90.805 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Order link" "https://www.lcsc.com/product-detail/C21190.html?s_z=n_C21190"
-			(at 105.41 90.805 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 105.41 90.805 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" ""
-			(at 105.41 90.805 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" ""
-			(at 105.41 90.805 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Contact Resistance (mΩ)" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Gender" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IR (A)" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "L (mm)" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer URL" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Match Code" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mounting Technology" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pins (pcs)" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Polarization" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Test Condition P" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tol. R" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Working Voltage (V (AC))" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LSCL" ""
-			(at 105.41 90.805 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "jlc" ""
-			(at 105.41 90.805 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "M" ""
-			(at 105.41 90.805 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 105.41 90.805 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "89f7ccb4-0c65-4824-b006-4d5daf54b67b")
-		)
-		(pin "2"
-			(uuid "ef091576-2f3c-4a89-93ae-bf25be0096b3")
-		)
-		(instances
-			(project "DigitalGuitarHub"
-				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "R26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED_Small")
 		(at 163.83 158.75 180)
 		(unit 1)
@@ -7402,7 +7064,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f2ef74f-a3f3-4a35-82df-1c93eddea6e9")
-		(property "Reference" "D13"
+		(property "Reference" "D45"
 			(at 163.83 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7412,7 +7074,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 163.83 161.798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7508,7 +7170,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D13")
+					(reference "D45")
 					(unit 1)
 				)
 			)
@@ -7525,7 +7187,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12a3d985-db76-4713-aed5-12d6bceeefeb")
-		(property "Reference" "D20"
+		(property "Reference" "D58"
 			(at 182.88 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7535,7 +7197,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 182.88 180.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7631,7 +7293,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D20")
+					(reference "D58")
 					(unit 1)
 				)
 			)
@@ -7648,7 +7310,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1712be94-fb60-4934-9e4a-1676b9801aab")
-		(property "Reference" "D73"
+		(property "Reference" "D55"
 			(at 354.33 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7658,7 +7320,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 354.33 161.798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7754,7 +7416,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D73")
+					(reference "D55")
 					(unit 1)
 				)
 			)
@@ -7771,7 +7433,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18e8a3f7-6250-44f4-9622-c6ae640e7819")
-		(property "Reference" "D22"
+		(property "Reference" "D11"
 			(at 201.93 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7781,7 +7443,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 201.93 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7877,7 +7539,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D22")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -7894,7 +7556,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18fa2766-5062-4bd9-b087-c8db552a7da3")
-		(property "Reference" "D70"
+		(property "Reference" "D19"
 			(at 354.33 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7904,7 +7566,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 354.33 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8000,7 +7662,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D70")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -8017,7 +7679,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "190aa25c-1f9f-4804-9617-792a53089dcf")
-		(property "Reference" "D6"
+		(property "Reference" "D32"
 			(at 144.78 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8027,7 +7689,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 144.78 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8123,7 +7785,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D6")
+					(reference "D32")
 					(unit 1)
 				)
 			)
@@ -8140,7 +7802,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a5e8a53-3975-4954-9f78-31596023c871")
-		(property "Reference" "D43"
+		(property "Reference" "D50"
 			(at 259.08 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8150,7 +7812,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 259.08 161.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8246,7 +7908,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D43")
+					(reference "D50")
 					(unit 1)
 				)
 			)
@@ -8263,7 +7925,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e3259f2-a732-486c-a284-ce2775a1c660")
-		(property "Reference" "D14"
+		(property "Reference" "D57"
 			(at 163.83 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8273,7 +7935,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 163.83 180.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8369,7 +8031,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D14")
+					(reference "D57")
 					(unit 1)
 				)
 			)
@@ -8386,7 +8048,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20207f40-a46a-44a2-981c-4fd6db469e44")
-		(property "Reference" "D24"
+		(property "Reference" "D35"
 			(at 201.93 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8396,7 +8058,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 201.93 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8492,7 +8154,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D24")
+					(reference "D35")
 					(unit 1)
 				)
 			)
@@ -8509,7 +8171,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "206e65e5-2d22-4cfd-b516-7c10a984e296")
-		(property "Reference" "D66"
+		(property "Reference" "D42"
 			(at 335.28 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8519,7 +8181,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 335.28 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8615,7 +8277,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D66")
+					(reference "D42")
 					(unit 1)
 				)
 			)
@@ -8632,7 +8294,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28f3c698-bb7d-4e23-98fd-8f683e0fd710")
-		(property "Reference" "D10"
+		(property "Reference" "D9"
 			(at 163.83 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8642,7 +8304,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 163.83 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8738,7 +8400,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D10")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -8755,7 +8417,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b3c33b1-7d72-411e-99f5-6052af88e467")
-		(property "Reference" "D18"
+		(property "Reference" "D34"
 			(at 182.88 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8765,7 +8427,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 182.88 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8861,7 +8523,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D18")
+					(reference "D34")
 					(unit 1)
 				)
 			)
@@ -8878,7 +8540,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f70c359-b9d8-4874-a675-e02369f00b9f")
-		(property "Reference" "D71"
+		(property "Reference" "D31"
 			(at 354.33 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8888,7 +8550,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 354.33 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8984,7 +8646,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D71")
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -9001,7 +8663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "320e4b90-4a7f-4ad8-a1df-db39d65b44da")
-		(property "Reference" "D45"
+		(property "Reference" "D74"
 			(at 259.08 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9011,7 +8673,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 259.08 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9107,7 +8769,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D45")
+					(reference "D74")
 					(unit 1)
 				)
 			)
@@ -9124,7 +8786,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "337edf57-e9d0-4260-84b5-588d7710a060")
-		(property "Reference" "D68"
+		(property "Reference" "D66"
 			(at 335.28 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9134,7 +8796,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 335.28 180.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9230,7 +8892,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D68")
+					(reference "D66")
 					(unit 1)
 				)
 			)
@@ -9247,7 +8909,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33b19e11-3c3e-458e-b80d-6b5b36b4dc06")
-		(property "Reference" "D52"
+		(property "Reference" "D16"
 			(at 297.18 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9257,7 +8919,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 297.18 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9353,7 +9015,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D52")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -9370,7 +9032,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "348f0ce4-2797-4d35-b983-694f8ab2881c")
-		(property "Reference" "D16"
+		(property "Reference" "D10"
 			(at 182.88 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9380,7 +9042,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 182.88 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9476,7 +9138,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D16")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -9493,7 +9155,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "37b43664-4b6b-44b1-90ea-3eebb2af2549")
-		(property "Reference" "D15"
+		(property "Reference" "D69"
 			(at 163.83 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9503,7 +9165,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 163.83 199.898 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9599,7 +9261,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D15")
+					(reference "D69")
 					(unit 1)
 				)
 			)
@@ -9616,7 +9278,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a82114c-5a88-41f1-a729-fc5d458dbd55")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR086"
 			(at 109.855 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -9676,7 +9338,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "#PWR078")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -9693,7 +9355,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3c38db48-90e5-4fda-a2d0-6130b71eb454")
-		(property "Reference" "D60"
+		(property "Reference" "D41"
 			(at 316.23 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9703,7 +9365,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 316.23 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9799,7 +9461,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D60")
+					(reference "D41")
 					(unit 1)
 				)
 			)
@@ -9816,7 +9478,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d0d637d-d690-4dd2-8384-f5cc32ee27f2")
-		(property "Reference" "D9"
+		(property "Reference" "D68"
 			(at 144.78 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9826,7 +9488,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 144.78 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9922,7 +9584,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D9")
+					(reference "D68")
 					(unit 1)
 				)
 			)
@@ -9939,7 +9601,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4677dc72-78b9-41ee-94b7-cf1b712f043d")
-		(property "Reference" "D39"
+		(property "Reference" "D73"
 			(at 240.03 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9949,7 +9611,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 240.03 199.898 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10045,7 +9707,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D39")
+					(reference "D73")
 					(unit 1)
 				)
 			)
@@ -10062,7 +9724,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a6b2626-7068-4d93-94e3-e10739e799e8")
-		(property "Reference" "D48"
+		(property "Reference" "D39"
 			(at 278.13 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10072,7 +9734,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 278.13 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10168,7 +9830,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D48")
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -10185,7 +9847,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f51ab75-8690-4de1-aee6-1e6ffef54da3")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR082"
 			(at 92.075 215.265 0)
 			(hide yes)
 			(show_name no)
@@ -10245,7 +9907,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "#PWR072")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -10262,7 +9924,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52e4fbd4-d890-43ec-8e6e-13b3115d9a47")
-		(property "Reference" "D55"
+		(property "Reference" "D52"
 			(at 297.18 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10272,7 +9934,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 297.18 161.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10368,7 +10030,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D55")
+					(reference "D52")
 					(unit 1)
 				)
 			)
@@ -10385,7 +10047,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52eb6e78-0927-40da-b904-5c8dcb74c551")
-		(property "Reference" "D21"
+		(property "Reference" "D70"
 			(at 182.88 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10395,7 +10057,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 182.88 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10491,7 +10153,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D21")
+					(reference "D70")
 					(unit 1)
 				)
 			)
@@ -10936,7 +10598,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c4a734a-e8b2-424b-a20d-3e9a99ab86f3")
-		(property "Reference" "D4"
+		(property "Reference" "D8"
 			(at 144.78 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10946,7 +10608,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 144.78 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11042,7 +10704,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D4")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -11059,7 +10721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d86c738-b86d-4697-8116-d7313622badc")
-		(property "Reference" "C38"
+		(property "Reference" "C40"
 			(at 91.567 203.327 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11470,7 +11132,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "C38")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -11487,7 +11149,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5df5800d-c0c0-4b5a-82f0-20e0d960cfa5")
-		(property "Reference" "D40"
+		(property "Reference" "D14"
 			(at 259.08 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11497,7 +11159,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 259.08 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11593,7 +11255,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D40")
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -11610,7 +11272,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "612fa3a6-2eb3-4dcd-8c5e-82e8226d2ad9")
-		(property "Reference" "D44"
+		(property "Reference" "D62"
 			(at 259.08 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11620,7 +11282,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 259.08 180.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11716,7 +11378,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D44")
+					(reference "D62")
 					(unit 1)
 				)
 			)
@@ -11733,7 +11395,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63a65669-f844-41c8-b786-b3542384852c")
-		(property "Reference" "D33"
+		(property "Reference" "D72"
 			(at 220.98 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11743,7 +11405,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 220.98 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11839,7 +11501,100 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D33")
+					(reference "D72")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 57.15 240.665 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67712c30-1e97-4fdf-81a8-0def3cfd29bb")
+		(property "Reference" "R35"
+			(at 59.69 239.3949 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "220R"
+			(at 59.69 241.9349 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 57.15 240.665 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 240.665 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 57.15 240.665 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 57.15 240.665 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1636221d-1788-4485-8c5f-907a28c4b7cd")
+		)
+		(pin "1"
+			(uuid "055f039e-96cb-486b-9488-87e6af264a5a")
+		)
+		(instances
+			(project "DigitalGuitarHub"
+				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -11856,7 +11611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "682d5d2e-262e-4984-b422-4d62abe0f52e")
-		(property "Reference" "D41"
+		(property "Reference" "D26"
 			(at 259.08 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11866,7 +11621,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 259.08 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11962,7 +11717,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D41")
+					(reference "D26")
 					(unit 1)
 				)
 			)
@@ -11979,7 +11734,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f814bbb-e11b-4c38-874a-f2c8d4dd2849")
-		(property "Reference" "U9"
+		(property "Reference" "U10"
 			(at 97.155 213.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12143,7 +11898,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "U9")
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -12160,7 +11915,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ce059dc-8215-4849-8a5d-e6d115cb9b82")
-		(property "Reference" "D46"
+		(property "Reference" "D15"
 			(at 278.13 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12170,7 +11925,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 278.13 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12266,7 +12021,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D46")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -12361,7 +12116,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8017e573-d0e7-4d45-9e98-45ba882241cd")
-		(property "Reference" "D32"
+		(property "Reference" "D60"
 			(at 220.98 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12371,7 +12126,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 220.98 180.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12467,7 +12222,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D32")
+					(reference "D60")
 					(unit 1)
 				)
 			)
@@ -12484,7 +12239,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81ad2c44-56e9-4cd3-8a79-3179c34fe071")
-		(property "Reference" "D67"
+		(property "Reference" "D54"
 			(at 335.28 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12494,7 +12249,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 335.28 161.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12590,7 +12345,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D67")
+					(reference "D54")
 					(unit 1)
 				)
 			)
@@ -12607,7 +12362,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "856a39f3-ec2c-4d8b-b696-e8b7d04e059f")
-		(property "Reference" "D5"
+		(property "Reference" "D20"
 			(at 144.78 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12617,7 +12372,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 144.78 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12713,7 +12468,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D5")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -12730,7 +12485,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88455c43-d7a3-4316-a626-07eb4c6e78c0")
-		(property "Reference" "D74"
+		(property "Reference" "D67"
 			(at 354.33 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12740,7 +12495,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 354.33 180.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12836,7 +12591,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D74")
+					(reference "D67")
 					(unit 1)
 				)
 			)
@@ -12853,7 +12608,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b44c93c-e9e5-447b-87d1-78b226a66ea1")
-		(property "Reference" "D69"
+		(property "Reference" "D78"
 			(at 335.28 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12863,7 +12618,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 335.28 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12959,7 +12714,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D69")
+					(reference "D78")
 					(unit 1)
 				)
 			)
@@ -12976,7 +12731,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8babfdb4-7232-46c9-83ad-0fca2d6d12fb")
-		(property "Reference" "D59"
+		(property "Reference" "D29"
 			(at 316.23 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12986,7 +12741,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 316.23 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13082,7 +12837,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D59")
+					(reference "D29")
 					(unit 1)
 				)
 			)
@@ -13099,7 +12854,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c078605-dc4f-4e59-a1ca-f84200c702e6")
-		(property "Reference" "D12"
+		(property "Reference" "D33"
 			(at 163.83 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13109,7 +12864,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 163.83 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13205,7 +12960,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D12")
+					(reference "D33")
 					(unit 1)
 				)
 			)
@@ -13222,7 +12977,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c320e7d-479c-42ec-ad7b-6a35b3a15592")
-		(property "Reference" "D51"
+		(property "Reference" "D75"
 			(at 278.13 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13232,7 +12987,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 278.13 199.898 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13328,7 +13083,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D51")
+					(reference "D75")
 					(unit 1)
 				)
 			)
@@ -13345,7 +13100,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d8f0c0a-7e98-4527-a952-9efa91d229c3")
-		(property "Reference" "D64"
+		(property "Reference" "D18"
 			(at 335.28 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13355,7 +13110,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 335.28 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13451,7 +13206,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D64")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -13468,7 +13223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8eeb9ff3-970e-4cce-81c8-0b0d5320cef0")
-		(property "Reference" "D31"
+		(property "Reference" "D48"
 			(at 220.98 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13478,7 +13233,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 220.98 161.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13574,7 +13329,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D31")
+					(reference "D48")
 					(unit 1)
 				)
 			)
@@ -13591,7 +13346,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "925f1f45-d2cc-4022-9cd0-82f9b4b85104")
-		(property "Reference" "D38"
+		(property "Reference" "D61"
 			(at 240.03 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13601,7 +13356,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 240.03 180.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13697,7 +13452,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D38")
+					(reference "D61")
 					(unit 1)
 				)
 			)
@@ -13705,7 +13460,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 57.15 240.665 0)
+		(at 105.41 90.805 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13713,29 +13468,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9a03b133-8301-450f-83b2-ad999e5f62dd")
-		(property "Reference" "R25"
-			(at 54.229 239.395 0)
+		(fields_autoplaced yes)
+		(uuid "9a9edd04-7d76-4ec9-9167-2bd417bc00c5")
+		(property "Reference" "R34"
+			(at 107.95 89.5349 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "1k"
-			(at 54.229 241.7064 0)
+		(property "Value" "220R"
+			(at 107.95 92.0749 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 57.15 240.665 0)
+			(at 105.41 90.805 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13745,8 +13503,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C21190.pdf"
-			(at 57.15 240.665 0)
+		(property "Datasheet" ""
+			(at 105.41 90.805 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13757,7 +13515,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 57.15 240.665 0)
+			(at 105.41 90.805 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13767,8 +13525,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190 "
-			(at 57.15 240.665 0)
+		(property "LCSC" "C22962"
+			(at 105.41 90.805 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13777,265 +13535,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Model" ""
-			(at 57.15 240.665 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Order link" "https://www.lcsc.com/product-detail/C21190.html?s_z=n_C21190"
-			(at 57.15 240.665 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" ""
-			(at 57.15 240.665 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" ""
-			(at 57.15 240.665 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" ""
-			(at 57.15 240.665 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Contact Resistance (mΩ)" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Gender" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "IR (A)" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "L (mm)" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer URL" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Match Code" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mounting Technology" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pins (pcs)" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Polarization" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Test Condition P" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tol. R" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Working Voltage (V (AC))" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LSCL" ""
-			(at 57.15 240.665 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "jlc" ""
-			(at 57.15 240.665 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "M" ""
-			(at 57.15 240.665 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 57.15 240.665 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6a783d56-4272-4783-8657-f1d112a137bd")
 		)
 		(pin "2"
-			(uuid "4f26b88b-5b33-4edc-8d2e-9fc720810841")
+			(uuid "0605a725-ed09-48b3-8f46-c66f543f56a1")
+		)
+		(pin "1"
+			(uuid "938806d4-48f5-461f-a020-0180e3500a20")
 		)
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "R25")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -14052,7 +13562,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9db6b3a9-1a75-4838-9a19-1b5397de8c2e")
-		(property "Reference" "D50"
+		(property "Reference" "D63"
 			(at 278.13 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14062,7 +13572,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 278.13 180.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14158,7 +13668,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D50")
+					(reference "D63")
 					(unit 1)
 				)
 			)
@@ -14175,7 +13685,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e8352f0-8844-4854-a097-8074fbe6a172")
-		(property "Reference" "D27"
+		(property "Reference" "D71"
 			(at 201.93 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14185,7 +13695,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 201.93 199.898 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14281,7 +13791,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D27")
+					(reference "D71")
 					(unit 1)
 				)
 			)
@@ -14299,7 +13809,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ee68825-d7f8-4c3e-bd0b-ee951e01a344")
-		(property "Reference" "U10"
+		(property "Reference" "U9"
 			(at 91.0433 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14463,7 +13973,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "U10")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -14480,7 +13990,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0d3a042-7f37-4442-8444-e4a3840ff0f1")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR085"
 			(at 95.25 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -14540,7 +14050,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "#PWR074")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -14557,7 +14067,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0d62c37-5d6e-44d4-b9c6-8a01faa87075")
-		(property "Reference" "D26"
+		(property "Reference" "D59"
 			(at 201.93 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14567,7 +14077,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 201.93 180.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14663,7 +14173,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D26")
+					(reference "D59")
 					(unit 1)
 				)
 			)
@@ -14680,7 +14190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a30ae275-5854-47a0-9eb5-33928997c7f0")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR084"
 			(at 81.28 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -14740,7 +14250,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "#PWR070")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -14757,7 +14267,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a574896d-4fd2-42d0-b18a-f7136e428855")
-		(property "Reference" "D65"
+		(property "Reference" "D30"
 			(at 335.28 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14767,7 +14277,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 335.28 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14863,7 +14373,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D65")
+					(reference "D30")
 					(unit 1)
 				)
 			)
@@ -14880,7 +14390,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5ae2680-733b-48f1-b75a-5319c87313c0")
-		(property "Reference" "D75"
+		(property "Reference" "D79"
 			(at 354.33 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14890,7 +14400,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 354.33 199.898 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14986,7 +14496,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D75")
+					(reference "D79")
 					(unit 1)
 				)
 			)
@@ -15003,7 +14513,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6d3c678-753b-4d50-a2b9-0b311c2ff9a8")
-		(property "Reference" "D63"
+		(property "Reference" "D77"
 			(at 316.23 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15013,7 +14523,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 316.23 199.898 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15109,7 +14619,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D63")
+					(reference "D77")
 					(unit 1)
 				)
 			)
@@ -15126,7 +14636,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a793b029-b118-497c-a76d-5fd007e423f7")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR078"
 			(at 73.025 107.315 0)
 			(hide yes)
 			(show_name no)
@@ -15186,7 +14696,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "#PWR071")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -15203,7 +14713,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa277f04-efb1-4a4c-a285-278d3f3489a9")
-		(property "Reference" "D25"
+		(property "Reference" "D47"
 			(at 201.93 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15213,7 +14723,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 201.93 161.798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15309,7 +14819,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D25")
+					(reference "D47")
 					(unit 1)
 				)
 			)
@@ -15326,7 +14836,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa59b036-c7df-4a5d-8a26-4cde877a9ee7")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR080"
 			(at 105.41 107.315 0)
 			(hide yes)
 			(show_name no)
@@ -15386,7 +14896,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "#PWR079")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -15403,7 +14913,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab20f4f6-a738-4fdd-acf6-54619d88f82a")
-		(property "Reference" "D61"
+		(property "Reference" "D53"
 			(at 316.23 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15413,7 +14923,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 316.23 161.798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15509,7 +15019,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D61")
+					(reference "D53")
 					(unit 1)
 				)
 			)
@@ -15526,7 +15036,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aeadb6aa-de9f-472d-9baa-72243f741da6")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR083"
 			(at 57.15 259.715 0)
 			(hide yes)
 			(show_name no)
@@ -15586,7 +15096,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "#PWR069")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -15613,7 +15123,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 201.93 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15726,7 +15236,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b3d7e7ef-29f7-48fc-bfe8-607dc0a4e375")
-		(property "Reference" "D29"
+		(property "Reference" "D24"
 			(at 220.98 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15736,7 +15246,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 220.98 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15832,7 +15342,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D29")
+					(reference "D24")
 					(unit 1)
 				)
 			)
@@ -15849,7 +15359,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b40b5436-99d3-4b6f-9823-d8e7baaf4834")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR077"
 			(at 85.725 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15909,7 +15419,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "#PWR075")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -15926,7 +15436,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6131007-56bc-45db-a8df-b75301d5cdcf")
-		(property "Reference" "D42"
+		(property "Reference" "D38"
 			(at 259.08 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15936,7 +15446,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 259.08 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16032,7 +15542,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D42")
+					(reference "D38")
 					(unit 1)
 				)
 			)
@@ -16049,7 +15559,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bf4a12ec-3a14-4797-9f6e-05fa2478c2f5")
-		(property "Reference" "D62"
+		(property "Reference" "D65"
 			(at 316.23 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16059,7 +15569,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 316.23 180.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16155,7 +15665,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D62")
+					(reference "D65")
 					(unit 1)
 				)
 			)
@@ -16172,7 +15682,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca50b55e-c60c-4a55-9922-8621ef5f1117")
-		(property "Reference" "D37"
+		(property "Reference" "D49"
 			(at 240.03 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16182,7 +15692,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 240.03 161.798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16278,7 +15788,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D37")
+					(reference "D49")
 					(unit 1)
 				)
 			)
@@ -16295,7 +15805,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb34b606-923a-4444-accd-6ea20ea2ad8d")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR081"
 			(at 95.25 200.025 0)
 			(hide yes)
 			(show_name no)
@@ -16356,7 +15866,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "#PWR073")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -16373,7 +15883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf702f4f-c718-40ac-a525-35d3d08318e8")
-		(property "Reference" "D19"
+		(property "Reference" "D46"
 			(at 182.88 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16383,7 +15893,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 182.88 161.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16479,7 +15989,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D19")
+					(reference "D46")
 					(unit 1)
 				)
 			)
@@ -16496,7 +16006,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf78fd8b-f776-42f9-bd7b-ceb25fc44fcd")
-		(property "Reference" "D35"
+		(property "Reference" "D25"
 			(at 240.03 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16506,7 +16016,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 240.03 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16602,7 +16112,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D35")
+					(reference "D25")
 					(unit 1)
 				)
 			)
@@ -16619,7 +16129,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d12155eb-9639-416e-baab-dbb35c87e839")
-		(property "Reference" "D47"
+		(property "Reference" "D27"
 			(at 278.13 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16629,7 +16139,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 278.13 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16725,7 +16235,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D47")
+					(reference "D27")
 					(unit 1)
 				)
 			)
@@ -16742,7 +16252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1c1273f-3809-4616-ac26-1be7abecfba8")
-		(property "Reference" "D11"
+		(property "Reference" "D21"
 			(at 163.83 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16752,7 +16262,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 163.83 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16848,7 +16358,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D11")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -16865,7 +16375,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d61dc2e5-ab2c-4518-8309-282177946dfd")
-		(property "Reference" "D17"
+		(property "Reference" "D22"
 			(at 182.88 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16875,7 +16385,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 182.88 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16971,7 +16481,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D17")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -16988,7 +16498,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de2f54ef-586f-4b13-97de-a00244c42ed5")
-		(property "Reference" "D54"
+		(property "Reference" "D40"
 			(at 297.18 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16998,7 +16508,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 297.18 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17094,7 +16604,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D54")
+					(reference "D40")
 					(unit 1)
 				)
 			)
@@ -17111,7 +16621,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0ab0a19-09d7-46bb-8298-d9966e2a191b")
-		(property "Reference" "D58"
+		(property "Reference" "D17"
 			(at 316.23 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17121,7 +16631,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 316.23 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17217,7 +16727,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D58")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -17234,7 +16744,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e56af0f8-4aa5-4c7a-a493-3436fb750255")
-		(property "Reference" "D30"
+		(property "Reference" "D36"
 			(at 220.98 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17244,7 +16754,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 220.98 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17340,7 +16850,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D30")
+					(reference "D36")
 					(unit 1)
 				)
 			)
@@ -17357,7 +16867,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb410326-c2e0-491f-a984-57125fa982d2")
-		(property "Reference" "D28"
+		(property "Reference" "D12"
 			(at 220.98 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17367,7 +16877,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 220.98 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17463,7 +16973,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D28")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -17480,7 +16990,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "edaf02f7-d6eb-4a3d-b58f-a719c8c2bfc9")
-		(property "Reference" "D53"
+		(property "Reference" "D28"
 			(at 297.18 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17490,7 +17000,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 297.18 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17586,7 +17096,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D53")
+					(reference "D28")
 					(unit 1)
 				)
 			)
@@ -17603,7 +17113,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eec67d9a-87ae-4f19-ad03-01d47a86c67f")
-		(property "Reference" "D56"
+		(property "Reference" "D64"
 			(at 297.18 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17613,7 +17123,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 297.18 180.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17709,7 +17219,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D56")
+					(reference "D64")
 					(unit 1)
 				)
 			)
@@ -17726,7 +17236,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f30e0a9a-40bd-489f-9f2b-c7c56f9d3916")
-		(property "Reference" "D8"
+		(property "Reference" "D56"
 			(at 144.78 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17736,7 +17246,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 144.78 180.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17832,7 +17342,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D8")
+					(reference "D56")
 					(unit 1)
 				)
 			)
@@ -17849,7 +17359,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3153fd4-b6f9-4f01-91ab-c33d135c38c6")
-		(property "Reference" "D7"
+		(property "Reference" "D44"
 			(at 144.78 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17859,7 +17369,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 144.78 161.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17955,7 +17465,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D7")
+					(reference "D44")
 					(unit 1)
 				)
 			)
@@ -17972,7 +17482,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f43a31b5-fcca-4204-9f8e-15001b8a189b")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR079"
 			(at 88.9 107.315 0)
 			(hide yes)
 			(show_name no)
@@ -18032,7 +17542,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "#PWR077")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -18049,7 +17559,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f44f329c-3966-4b98-a7f5-02470dc07bbc")
-		(property "Reference" "D34"
+		(property "Reference" "D13"
 			(at 240.03 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18059,7 +17569,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 240.03 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18155,7 +17665,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D34")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -18172,7 +17682,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f45ee946-b7be-411b-8e30-6a84a25da769")
-		(property "Reference" "D49"
+		(property "Reference" "D51"
 			(at 278.13 156.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18182,7 +17692,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 278.13 161.798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18278,7 +17788,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D49")
+					(reference "D51")
 					(unit 1)
 				)
 			)
@@ -18295,7 +17805,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9cf299c-14b8-4d09-8d93-45bb3534010a")
-		(property "Reference" "D36"
+		(property "Reference" "D37"
 			(at 240.03 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18305,7 +17815,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 240.03 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18401,7 +17911,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D36")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -18418,7 +17928,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "faf80f09-43fe-4fcc-9eba-84f4d2c16153")
-		(property "Reference" "D57"
+		(property "Reference" "D76"
 			(at 297.18 194.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18428,7 +17938,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 297.18 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18524,7 +18034,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D57")
+					(reference "D76")
 					(unit 1)
 				)
 			)
@@ -18541,7 +18051,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ffd37c33-6e24-492b-8d8e-9f61ad23c0e2")
-		(property "Reference" "D72"
+		(property "Reference" "D43"
 			(at 354.33 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18551,7 +18061,7 @@
 				)
 			)
 		)
-		(property "Value" "5mA"
+		(property "Value" "GR"
 			(at 354.33 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18647,7 +18157,7 @@
 		(instances
 			(project "DigitalGuitarHub"
 				(path "/1a9582e9-448a-4404-b9ed-af84de05bda4/f7cb9b8f-0424-467f-ac33-e32c7170f63e"
-					(reference "D72")
+					(reference "D43")
 					(unit 1)
 				)
 			)
